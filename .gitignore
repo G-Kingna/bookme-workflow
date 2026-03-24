@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# 备份文件
+*.bak
+*.backup
+
+# 临时文件
+/tmp/
+*.tmp
+note_input.txt
+
+# 用户配置（包含个人路径，不提交）
+.claude/claude_desktop_config.json
+config.local.sh
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
